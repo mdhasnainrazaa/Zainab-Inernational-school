@@ -269,7 +269,7 @@ export default function HomePage({ onOpenEnquiry }) {
             >
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-zips-green-50 border border-zips-green-200 text-zips-green-950 text-[11px] font-bold uppercase tracking-wider">
                 <Sparkles className="w-3 h-3 text-zips-gold-600" />
-                <span>Quality Education • CBSE Pattern • Nursery to Class VIII</span>
+                <span>Quality Education • CBSE Pattern • Nursery to Class IX</span>
               </div>
 
               <h3 className="text-xl sm:text-2xl font-sans font-bold text-zips-green-950 leading-snug">

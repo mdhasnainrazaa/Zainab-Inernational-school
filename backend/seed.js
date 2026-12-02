@@ -44,11 +44,11 @@ const seedData = async () => {
     // 3. Initial School Notices
     await Notice.create([
       {
-        title: 'Admissions Open for Academic Session 2026–27 (Nursery to Class VIII)',
+        title: 'Admissions Open for Academic Session 2026–27 (Nursery to Class IX)',
         category: 'Admissions',
         priority: 'Urgent',
-        shortSummary: 'Online & walk-in registrations are underway for Nursery to Class VIII. Schedule a personal campus tour & counseling session.',
-        content: 'Zainab International Public School announces admissions open for Academic Session 2026-2027 from Nursery & KG up to Class VIII. Parents are invited to register online or visit our admissions helpdesk behind CDF, Rathgawan, Aligarh between 8:00 AM – 3:30 PM.',
+        shortSummary: 'Online & walk-in registrations are underway for Nursery to Class IX. Schedule a personal campus tour & counseling session.',
+        content: 'Zainab International Public School announces admissions open for Academic Session 2026-2027 from Nursery & KG up to Class IX. Parents are invited to register online or visit our admissions helpdesk behind CDF, Rathgawan, Aligarh between 8:00 AM – 3:30 PM.',
         publishDate: new Date('2026-10-06T08:00:00.000Z'),
         targetAudience: 'Parents',
         isActive: true,
@@ -68,7 +68,7 @@ const seedData = async () => {
         category: 'Events',
         priority: 'Normal',
         shortSummary: 'Intra-school selection trials for Athletics, Martial Arts (Karate), Chess, and Speed Math beginning next week.',
-        content: 'Selection trials for upcoming Inter-House Athletics, Karate, Yoga, and Chess championships will take place on the campus sports ground. Students from Class I to VIII can register with their sports instructors.',
+        content: 'Selection trials for upcoming Inter-House Athletics, Karate, Yoga, and Chess championships will take place on the campus sports ground. Students from Class I to IX can register with their sports instructors.',
         publishDate: new Date('2026-10-01T10:00:00.000Z'),
         targetAudience: 'Students',
         isActive: true,

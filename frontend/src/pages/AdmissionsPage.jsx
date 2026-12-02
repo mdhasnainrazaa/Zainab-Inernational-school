@@ -59,14 +59,14 @@ export default function AdmissionsPage() {
     <div>
       <SEO
         title="Admissions 2026-2027 | Process, Eligibility & Online Form"
-        description="Apply for admission at Zainab International Public School for the 2026-27 session. Nursery to Class VIII in Rathgawan, Aligarh. Step-by-step guidance and downloadable PDF admission form."
+        description="Apply for admission at Zainab International Public School for the 2026-27 session. Nursery to Class IX in Rathgawan, Aligarh. Step-by-step guidance and downloadable PDF admission form."
         schemaType="FAQPage"
       />
 
       <PageHero
         badge="Admissions Open 2026-2027"
         title="Begin Your Child’s Journey at ZIPS"
-        subtitle="Transparent admission process, caring student counseling, and simple documentation for Nursery to Class VIII."
+        subtitle="Transparent admission process, caring student counseling, and simple documentation for Nursery to Class IX."
         breadcrumb={[{ name: 'Admissions' }]}
         bgImage="/infrastructure/zips-school-principal-office-conference-room.webp"
       />
@@ -88,7 +88,7 @@ export default function AdmissionsPage() {
                   Download Printable Admission Form (PDF)
                 </h3>
                 <p className="text-xs sm:text-sm text-gray-200 leading-relaxed max-w-2xl">
-                  Prefer to apply offline? Download the official print-ready PDF form for Session {SCHOOL_INFO.academicSession} (Nursery to Class VIII). Fill it out and submit it at our school admission reception with the required documents.
+                  Prefer to apply offline? Download the official print-ready PDF form for Session {SCHOOL_INFO.academicSession} (Nursery to Class IX). Fill it out and submit it at our school admission reception with the required documents.
                 </p>
                 <div className="flex flex-wrap items-center gap-3 text-[11px] text-amber-200 pt-0.5">
                   <span>✓ Format: Official PDF Document</span>
@@ -317,7 +317,7 @@ export default function AdmissionsPage() {
                       </span>
                       <div className="flex items-center gap-1 text-[10px] font-bold">
                         <span className="px-1.5 py-0.5 rounded bg-amber-400 text-zips-green-950 font-extrabold">{SCHOOL_INFO.academicSession}</span>
-                        <span className="px-1.5 py-0.5 rounded bg-white/20 text-white">NURSERY – VIII</span>
+                        <span className="px-1.5 py-0.5 rounded bg-white/20 text-white">NURSERY – IX</span>
                       </div>
                     </div>
 
@@ -452,6 +452,7 @@ export default function AdmissionsPage() {
                               <option value="Class VI">Class VI</option>
                               <option value="Class VII">Class VII</option>
                               <option value="Class VIII">Class VIII</option>
+                              <option value="Class IX">Class IX</option>
                             </select>
                           </div>
                           {errors.classApplyingFor && (

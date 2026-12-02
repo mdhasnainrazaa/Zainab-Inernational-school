@@ -409,7 +409,7 @@ export default function AboutPage({ onOpenEnquiry }) {
         </div>
       </section>
 
-      {/* 6. ZIPS Faculties */}
+      {/* 6. ZIPS Faculties (Temporarily commented out)
       <section id="faculties" className="py-20 bg-[#FDFCF7] relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <SectionHeader
@@ -424,10 +424,8 @@ export default function AboutPage({ onOpenEnquiry }) {
                 key={fac.id}
                 className="bg-white rounded-2xl p-5 border border-gray-200/90 hover:border-zips-gold-400 shadow-soft hover:shadow-md transition-all duration-300 flex items-start gap-4 group relative overflow-hidden"
               >
-                {/* Subtle top accent bar */}
                 <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-zips-green-800 via-zips-gold-400 to-zips-green-900"></div>
 
-                {/* Portrait Avatar or Initials */}
                 <div className="relative flex-shrink-0">
                   {fac.image ? (
                     <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden border-2 border-zips-gold-300/80 shadow-sm bg-gray-100 group-hover:scale-105 transition-transform duration-300">
@@ -447,7 +445,6 @@ export default function AboutPage({ onOpenEnquiry }) {
                     </div>
                   )}
 
-                  {/* Index badge overlaid on photo */}
                   {fac.image && (
                     <div className="absolute -top-1.5 -left-1.5 w-6 h-6 rounded-full bg-zips-green-950 text-zips-gold-300 text-[10px] font-mono font-bold flex items-center justify-center border border-zips-gold-400 shadow-xs">
                       {fac.id}
@@ -455,7 +452,6 @@ export default function AboutPage({ onOpenEnquiry }) {
                   )}
                 </div>
 
-                {/* Faculty Details */}
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-1.5 flex-wrap">
                     <h4 className="font-sans font-bold text-base text-zips-green-950 group-hover:text-zips-gold-700 transition-colors">
@@ -463,7 +459,6 @@ export default function AboutPage({ onOpenEnquiry }) {
                     </h4>
                   </div>
 
-                  {/* Role Pill */}
                   <div className="mt-1">
                     <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-zips-green-100/80 text-zips-green-900 border border-zips-green-200">
                       <Award className="w-3 h-3 text-zips-gold-600 flex-shrink-0" />
@@ -471,7 +466,6 @@ export default function AboutPage({ onOpenEnquiry }) {
                     </span>
                   </div>
 
-                  {/* Qualification */}
                   <div className="mt-2.5 pt-2 border-t border-gray-100 flex items-start gap-1.5">
                     <GraduationCap className="w-3.5 h-3.5 text-zips-gold-600 flex-shrink-0 mt-0.5" />
                     <p className="text-xs text-gray-600 font-medium leading-relaxed">
@@ -484,6 +478,7 @@ export default function AboutPage({ onOpenEnquiry }) {
           </div>
         </div>
       </section>
+      */}
 
       {/* 7. Values & Character Attributes Grid */}
       <section id="values" className="py-20 bg-[#FDFCF7]">

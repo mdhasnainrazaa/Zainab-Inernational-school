@@ -316,6 +316,7 @@ export default function ContactPage() {
                               <option value="Class VI">Class VI</option>
                               <option value="Class VII">Class VII</option>
                               <option value="Class VIII">Class VIII</option>
+                              <option value="Class IX">Class IX</option>
                             </select>
                           </div>
                           {errors.classApplyingFor && (

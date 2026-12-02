@@ -5,7 +5,7 @@ export const SCHOOL_INFO = {
   headline: 'Shaping Confident Learners. Building Strong Character.',
   subheadline: 'An international-standard educational institution in Rathgawan, Aligarh, blending an Indian mind, heart, and soul with 21st-century global excellence.',
   phones: ['+91-9411030100', '+91-9411022252'],
-  email: 'zipsinternationaleducation@gmail.com',
+  email: 'zipsaligarh@gmail.com',
   address: {
     line1: 'Behind CDF, Krishi Vigyan Kendra',
     locality: 'Rathgawan',
@@ -20,7 +20,7 @@ export const SCHOOL_INFO = {
     youtube: 'https://www.youtube.com',
   },
   academicSession: '2026-2027',
-  gradesOffered: 'Nursery to Class VIII (Expanding to Higher Grades)',
+  gradesOffered: 'Nursery to Class IX (Expanding to Higher Grades)',
   officeHours: 'Monday – Saturday: 8:00 AM – 3:30 PM',
 };
 
@@ -332,7 +332,7 @@ export const REQUIRED_DOCUMENTS = [
 export const ADMISSION_FAQS = [
   {
     q: 'What classes are currently open for admission at ZIPS?',
-    a: 'Admissions are open for the 2026-2027 academic session from Nursery and KG up to Class VIII. Higher secondary stream expansion details are published annually.',
+    a: 'Admissions are open for the 2026-2027 academic session from Nursery and KG up to Class IX. Higher secondary stream expansion details are published annually.',
   },
   {
     q: 'How does ZIPS balance modern education with traditional values?',
@@ -355,11 +355,11 @@ export const ADMISSION_FAQS = [
 export const SAMPLE_NOTICES = [
   {
     _id: 'notice-1',
-    title: 'Admissions Open for Academic Session 2026–27 (Nursery to Class VIII)',
+    title: 'Admissions Open for Academic Session 2026–27 (Nursery to Class IX)',
     category: 'Admissions',
     priority: 'Urgent',
-    shortSummary: 'Online & walk-in registrations are underway for Nursery to Class VIII. Schedule a personal campus tour & counseling session.',
-    content: 'Zainab International Public School announces admissions open for Academic Session 2026-2027 from Nursery & KG up to Class VIII. Parents are invited to register online or visit our admissions helpdesk behind CDF, Rathgawan, Aligarh between 8:00 AM – 3:30 PM.',
+    shortSummary: 'Online & walk-in registrations are underway for Nursery to Class IX. Schedule a personal campus tour & counseling session.',
+    content: 'Zainab International Public School announces admissions open for Academic Session 2026-2027 from Nursery & KG up to Class IX. Parents are invited to register online or visit our admissions helpdesk behind CDF, Rathgawan, Aligarh between 8:00 AM – 3:30 PM.',
     publishDate: '2026-10-06T08:00:00.000Z',
     targetAudience: 'Parents',
     attachmentUrl: '#',
@@ -383,7 +383,7 @@ export const SAMPLE_NOTICES = [
     category: 'Events',
     priority: 'Normal',
     shortSummary: 'Intra-school selection trials for Athletics, Martial Arts (Karate), Chess, and Speed Math beginning next week.',
-    content: 'Selection trials for upcoming Inter-House Athletics, Karate, Yoga, and Chess championships will take place on the campus sports ground. Students from Class I to VIII can register with their sports instructors.',
+    content: 'Selection trials for upcoming Inter-House Athletics, Karate, Yoga, and Chess championships will take place on the campus sports ground. Students from Class I to IX can register with their sports instructors.',
     publishDate: '2026-10-01T10:00:00.000Z',
     targetAudience: 'Students',
     attachmentUrl: '',
@@ -580,13 +580,6 @@ export const ZIPS_FACULTIES = [
     image: '/faculty/sabir-hussain.png',
   },
   {
-    id: 2,
-    name: 'Ms. Naghmi Firdaus',
-    role: 'Principal',
-    qualification: 'M.Sc, B.Ed, B.Sc',
-    image: '/faculty/naghmi-firdaus.png',
-  },
-  {
     id: 3,
     name: 'Ms. Ashiya Begum',
     role: 'Vice Principal',
@@ -601,32 +594,11 @@ export const ZIPS_FACULTIES = [
     image: '/faculty/ambreen.png',
   },
   {
-    id: 5,
-    name: 'Mr. Mohd Malik Rana',
-    role: 'Discipline Incharge',
-    qualification: 'BA, BLIB, MA',
-    image: '/faculty/mohd-malik-rana.png',
-  },
-  {
-    id: 6,
-    name: 'Ms. Sumaiya Parveen',
-    role: 'Faculty',
-    qualification: 'B.Ed, M.Sc, B.Sc',
-    image: '/faculty/sumaiya-parveen.png',
-  },
-  {
     id: 7,
     name: 'Ms. Noosha Wasi',
     role: 'Faculty',
     qualification: 'MCA, BCA, Dip. Engg. (CS)',
     image: '/faculty/noosha-wasi.png',
-  },
-  {
-    id: 8,
-    name: 'Mr. Mohd Rahman',
-    role: 'Faculty',
-    qualification: 'B.Ed, B.Sc',
-    image: '/faculty/mohd-rahman.png',
   },
   {
     id: 9,
@@ -636,25 +608,11 @@ export const ZIPS_FACULTIES = [
     image: '/faculty/sheaha-ajmal.png',
   },
   {
-    id: 10,
-    name: 'Mr. Mohd. Aslam Abbas',
-    role: 'Faculty',
-    qualification: 'D.El.Ed (BTC), B.Sc, UPTET/CTET',
-    image: '/faculty/mohd-aslam-abbas.png',
-  },
-  {
     id: 11,
     name: 'Ms. Sehba Rahat',
     role: 'Faculty',
     qualification: 'M.A (Urdu), B.A',
     image: null,
-  },
-  {
-    id: 12,
-    name: 'Ms. Khizra Fatima',
-    role: 'Faculty',
-    qualification: 'B.Com',
-    image: '/faculty/khizra-fatima.png',
   },
   {
     id: 13,
@@ -669,13 +627,6 @@ export const ZIPS_FACULTIES = [
     role: 'Faculty',
     qualification: 'B.Ed, MA, BA, DCA',
     image: '/faculty/samreen-tayab.png',
-  },
-  {
-    id: 15,
-    name: 'Ms. Madiha Fatima',
-    role: 'Faculty',
-    qualification: 'M.Com (Pursuing), B.Com, DAA',
-    image: '/faculty/madiha-fatima.png',
   },
 ];
 

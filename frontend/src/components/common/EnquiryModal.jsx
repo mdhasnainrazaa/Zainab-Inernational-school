@@ -148,7 +148,7 @@ export default function EnquiryModal({ isOpen, onClose }) {
                       </span>
                       <div className="flex items-center gap-1 text-[10px] font-bold">
                         <span className="px-1.5 py-0.5 rounded bg-amber-400 text-zips-green-950 font-extrabold">{SCHOOL_INFO.academicSession}</span>
-                        <span className="px-1.5 py-0.5 rounded bg-white/20 text-white">NURSERY – VIII</span>
+                        <span className="px-1.5 py-0.5 rounded bg-white/20 text-white">NURSERY – IX</span>
                       </div>
                     </div>
 
@@ -283,6 +283,7 @@ export default function EnquiryModal({ isOpen, onClose }) {
                               <option value="Class VI">Class VI</option>
                               <option value="Class VII">Class VII</option>
                               <option value="Class VIII">Class VIII</option>
+                              <option value="Class IX">Class IX</option>
                             </select>
                           </div>
                           {errors.classApplyingFor && (

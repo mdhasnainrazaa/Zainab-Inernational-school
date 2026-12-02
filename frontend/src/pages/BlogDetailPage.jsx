@@ -106,7 +106,7 @@ export default function BlogDetailPage({ onOpenEnquiry }) {
           <div className="bg-gradient-to-r from-zips-green-950 to-zips-green-900 text-white rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xl border border-zips-gold-500/30">
             <div>
               <h4 className="font-sans font-bold text-lg text-white">Experience ZIPS in Person</h4>
-              <p className="text-xs text-gray-300 mt-0.5">Admissions Open 2026-27 (Nursery to Class VIII)</p>
+              <p className="text-xs text-gray-300 mt-0.5">Admissions Open 2026-27 (Nursery to Class IX)</p>
             </div>
             <button
               onClick={onOpenEnquiry}
