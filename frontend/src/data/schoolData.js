@@ -16,8 +16,8 @@ export const SCHOOL_INFO = {
   },
   social: {
     instagram: 'https://www.instagram.com/zipsaligarh/',
-    facebook: 'https://www.facebook.com',
-    youtube: 'https://www.youtube.com',
+    facebook: 'https://www.facebook.com/Zipsedu/',
+    youtube: 'https://www.youtube.com/@zipsaligarh',
   },
   academicSession: '2026-2027',
   gradesOffered: 'Nursery to Class IX (Expanding to Higher Grades)',

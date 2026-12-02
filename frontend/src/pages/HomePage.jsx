@@ -128,9 +128,6 @@ export default function HomePage({ onOpenEnquiry }) {
           ))}
           {/* Subtle Soft Vignette Overlay for Crisp Visibility & Text Contrast */}
           <div className="absolute inset-0 bg-gradient-to-t from-zips-green-950/90 via-black/25 to-black/35"></div>
-          {/* Subtle gold decorative rings */}
-          <div className="absolute top-1/4 -right-20 w-96 h-96 rounded-full border border-zips-gold-500/20 blur-xs pointer-events-none"></div>
-          <div className="absolute bottom-10 -left-20 w-80 h-80 rounded-full border border-zips-gold-500/15 pointer-events-none"></div>
         </div>
 
         <div className="relative z-10 max-w-5xl mx-auto text-center mt-auto mb-2">

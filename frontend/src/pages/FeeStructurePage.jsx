@@ -116,12 +116,12 @@ export default function FeeStructurePage({ onOpenEnquiry }) {
                         <p className="text-[11px] font-normal text-gray-500 mt-0.5">{row.description}</p>
                       </td>
                       <td className="py-4 px-4 sm:px-6 text-center font-bold font-mono text-zips-charcoal-900 border-r border-gray-200">
-                        <span className="bg-emerald-50 text-emerald-800 px-3 py-1 rounded-full border border-emerald-200">
+                        <span className="inline-block whitespace-nowrap bg-emerald-50 text-emerald-800 px-3 py-1 rounded-full border border-emerald-200">
                           {row.monthlyDisplay}
                         </span>
                       </td>
                       <td className="py-4 px-4 sm:px-6 text-center font-bold font-mono text-zips-green-950">
-                        <span className="bg-amber-50 text-amber-900 px-3 py-1 rounded-full border border-amber-300">
+                        <span className="inline-block whitespace-nowrap bg-amber-50 text-amber-900 px-3 py-1 rounded-full border border-amber-300">
                           {row.totalDisplay}
                         </span>
                       </td>
@@ -264,7 +264,7 @@ export default function FeeStructurePage({ onOpenEnquiry }) {
                 <Sparkles className="w-3.5 h-3.5" />
                 <span>Admissions Counseling Desk</span>
               </div>
-              <h3 className="text-xl sm:text-2xl font-bold font-sans">
+              <h3 className="text-xl sm:text-2xl font-bold font-sans text-white">
                 Need Help with Admission & Fees?
               </h3>
               <p className="text-xs sm:text-sm text-gray-300 mt-1 max-w-lg">
