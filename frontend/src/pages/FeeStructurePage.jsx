@@ -33,13 +33,13 @@ export default function FeeStructurePage({ onOpenEnquiry }) {
   return (
     <div>
       <SEO
-        title="Fee Structure Session 2025-26 | Zainab International Public School"
-        description="Official tuition and monthly fee structure for Session 2025-26 at Zainab International Public School, Rathgawan, Aligarh. Transparent fees from Nursery to Class IX."
+        title="Fee Structure Session 2026-27 | Zainab International Public School"
+        description="Official tuition and monthly fee structure for Session 2026-27 at Zainab International Public School, Rathgawan, Aligarh. Transparent fees from Nursery to Class IX."
         schemaType="WebPage"
       />
 
       <PageHero
-        badge="Official Tuition Circular • Session 2025-26"
+        badge="Official Tuition Circular • Session 2026-27"
         title="Transparent & Affordable Fee Structure"
         subtitle="World-class educational experience accessible to every aspiring student with clear monthly and annual tuition schedules."
         breadcrumb={[{ name: 'Fee Structure' }]}
@@ -145,7 +145,7 @@ export default function FeeStructurePage({ onOpenEnquiry }) {
 
               <a
                 href="/fee-structure.png"
-                download="ZIPS-Fee-Structure-2025-26.png"
+                download="ZIPS-Fee-Structure-2026-27.png"
                 className="px-4 py-2 rounded-xl text-xs font-bold text-zips-green-950 bg-white border border-gray-300 hover:bg-gray-50 shadow-xs flex items-center gap-2 flex-shrink-0 transition-colors"
               >
                 <Download className="w-4 h-4 text-zips-green-900" />

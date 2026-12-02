@@ -451,7 +451,7 @@ export const PARENT_TESTIMONIALS = [
 ];
 
 export const FEE_STRUCTURE = {
-  session: '2025-26',
+  session: '2026-27',
   currency: 'INR',
   currencySymbol: '₹',
   schedule: [
