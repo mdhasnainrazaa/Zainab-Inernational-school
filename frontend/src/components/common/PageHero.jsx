@@ -21,8 +21,6 @@ export default function PageHero({
           className={`w-full h-full object-cover filter brightness-[0.78] contrast-[1.05] transition-transform duration-700 ${imageClassName}`}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-zips-green-950 via-zips-green-950/45 to-black/30"></div>
-        {/* Subtle geometric gold accent */}
-        <div className="absolute -right-24 -top-24 w-96 h-96 rounded-full border border-zips-gold-500/20 pointer-events-none"></div>
       </div>
 
       <div className="relative z-10 max-w-5xl mx-auto text-center">
